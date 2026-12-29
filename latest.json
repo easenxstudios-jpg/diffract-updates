@@ -1,12 +1,12 @@
 {
-  "version": "1.2.0",
-  "released": "2026-12-27",
-  "title": "Diffract v1.2.0",
+  "version": "1.2.1",
+  "released": "2026-12-29",
+  "title": "Diffract v1.2.1",
   "notes": [
-    "Smoother, softer color glow on text and cards",
-    "Cleaner outer fades with no harsh borders",
-    "Straighter, sharper card edges when the wave passes over",
-    "Refined Eclipse Halo glow for crisp, readable titles"
+    "New Thermal Logo effect with rich heat-map glow and smooth outer bloom",
+    "Full 360-degree Direction and Origin control for Thermal Logo",
+    "Cleaner 28-preset library trimmed to only the strongest looks",
+    "Built-in update notifications right inside the panel"
   ],
   "downloadUrl": "https://easenxstudios.gumroad.com/l/diffract",
   "discordUrl": "https://discord.com/channels/1585926767024279604/1585931896834097264",
