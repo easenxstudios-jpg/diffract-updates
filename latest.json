@@ -1,0 +1,14 @@
+﻿{
+  "version": "1.2.0",
+  "released": "2026-12-27",
+  "title": "Diffract v1.2.0",
+  "notes": [
+    "Smoother, softer color glow on text and cards",
+    "Cleaner outer fades with no harsh borders",
+    "Straighter, sharper card edges when the wave passes over",
+    "Refined Eclipse Halo glow for crisp, readable titles"
+  ],
+  "downloadUrl": "https://easenxstudios.gumroad.com/l/diffract",
+  "discordUrl": "https://discord.com/channels/1585926767024279604/1585931896834097264",
+  "platform": "windows"
+}
