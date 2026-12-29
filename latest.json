@@ -1,12 +1,12 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "released": "2026-12-29",
-  "title": "Diffract v1.2.1",
+  "title": "Diffract v1.2.2",
   "notes": [
-    "New Thermal Logo effect with rich heat-map glow and smooth outer bloom",
-    "Full 360-degree Direction and Origin control for Thermal Logo",
-    "Cleaner 28-preset library trimmed to only the strongest looks",
-    "Built-in update notifications right inside the panel"
+    "Fixed Thermal Logo in After Effects to render its true heat-map effect",
+    "Thermal Logo now follows your Color Spectrum palette and custom swatches live",
+    "True bottom-to-top sweep with organic blending domes wrapping cleanly around letter edges",
+    "Cleaner white-background glow with full-intensity playback from frame 0"
   ],
   "downloadUrl": "https://easenxstudios.gumroad.com/l/diffract",
   "discordUrl": "https://discord.com/channels/1585926767024279604/1585931896834097264",
